@@ -77,6 +77,9 @@
         <mxCell id="y7uOkHhOjHlutsjSWric-34" parent="y7uOkHhOjHlutsjSWric-2" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" value="Проконсультировать по приему и хранению" vertex="1">
           <mxGeometry height="80" width="145" x="990" y="132.5" as="geometry" />
         </mxCell>
+        <mxCell id="t1OYeg_caRZEAZ9zlaAs-1" parent="y7uOkHhOjHlutsjSWric-2" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=14;fontFamily=Times New Roman;" value="Покупатель получил препарат" vertex="1">
+          <mxGeometry height="57.5" width="69" x="1175.5" y="216.25" as="geometry" />
+        </mxCell>
         <mxCell id="y7uOkHhOjHlutsjSWric-3" parent="y7uOkHhOjHlutsjSWric-1" style="swimlane;swimlaneCorners=1;startSize=20;horizontal=0;html=1;" value="Кассир" vertex="1">
           <mxGeometry height="130" width="1550" y="330" as="geometry" />
         </mxCell>
