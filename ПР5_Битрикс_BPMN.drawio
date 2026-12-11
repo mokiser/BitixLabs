@@ -22,7 +22,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="y7uOkHhOjHlutsjSWric-6" parent="y7uOkHhOjHlutsjSWric-2" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=14;fontFamily=Times New Roman;" value="Покупатель обратился в апртеку" vertex="1">
-          <mxGeometry height="65" width="120" x="65" y="32.5" as="geometry" />
+          <mxGeometry height="65" width="120" x="85" y="32.5" as="geometry" />
         </mxCell>
         <mxCell id="y7uOkHhOjHlutsjSWric-23" edge="1" parent="y7uOkHhOjHlutsjSWric-2" source="y7uOkHhOjHlutsjSWric-7" style="edgeStyle=none;curved=0;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="y7uOkHhOjHlutsjSWric-11">
           <mxGeometry relative="1" as="geometry">
